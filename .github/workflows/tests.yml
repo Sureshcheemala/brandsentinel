@@ -1,0 +1,24 @@
+name: Python tests
+on:
+  push:
+    branches: [main]
+    paths: ['app/**', 'tests/**', 'data/**', 'samples/**', '*.py', '.github/workflows/tests.yml']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Run unit and local API tests
+        run: python -m unittest discover -s tests -t . -v
+        env:
+          BS_DB: ${{ runner.temp }}/brandsentinel-test.db
