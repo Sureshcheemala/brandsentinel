@@ -1,5 +1,7 @@
 # BrandSentinel
 
+[**Try the interactive demo →**](https://sureshcheemala.github.io/demos/#brand) · Rule simulation with sample data. Changes stay in the browser.
+
 [![Python tests](https://github.com/Sureshcheemala/brandsentinel/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sureshcheemala/brandsentinel/actions/workflows/tests.yml) · [Review screenshots](./docs/screenshots) · [Demo script](./docs/DEMO_SCRIPT.md)
 
 Pre-publication brand governance. A creator submits text, HTML, Markdown, a Word document or an image. BrandSentinel checks it against the organisation's approved guidelines, facts, terminology and assets, explains every finding with the rule or fact behind it, and suggests a fix that keeps the creator's intent. Humans decide: suggestions are never applied automatically, and reviewers, managers and admins control approval.
